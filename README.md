@@ -3,7 +3,6 @@
 | Certificate | Issuer | Date | Link |
 |---|---|---|---|
 | AI for All: From Basics to GenAI Practice | NVIDIA | Dec 2026 | [View](https://github.com/itsthanush/Certifications/blob/main/AI-for-All-Basics-to-GenAI.png?raw=true)· [Download](https://github.com/itsthanush/REPO-NAME/raw/main/NVIDIA/AI-for-All-Basics-to-GenAI.pdf) |
-
 | Introduction to Networking | NVIDIA | Dec 2026 | [View](NVIDIA/Introduction-to-Networking.pdf) · [Download](https://github.com/itsthanush/REPO-NAME/raw/main/NVIDIA/Introduction-to-Networking.pdf) |
 
 
